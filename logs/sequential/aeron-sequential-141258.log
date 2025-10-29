@@ -1,0 +1,242 @@
+[2025-10-28 14:12:58] Iniciando simulación en modo: sequential
+[2025-10-28 14:12:58] Avión [IBE-001] INICIA ciclo
+[2025-10-28 14:12:58] Avión [IBE-001] solicita aterrizaje
+[2025-10-28 14:12:58] Avión [IBE-001] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:12:58] Avión [IBE-001] aterrizó en Pista [R1]
+[2025-10-28 14:12:58] Avión [IBE-001] se desplaza a Puerta [PUE1]
+[2025-10-28 14:12:58] Pasajeros se montan en Avión [IBE-001]
+[2025-10-28 14:12:58] Avión [IBE-001] finalizó en Puerta [PUE1]
+[2025-10-28 14:12:58] Avión [IBE-001] solicita despegue
+[2025-10-28 14:12:58] Avión [IBE-001] autorizado para despegar en Pista [R1]
+[2025-10-28 14:12:58] Avión [IBE-001] despegó de Pista [R1]
+[2025-10-28 14:12:58] Avión [IBE-001] ahora está en vuelo
+[2025-10-28 14:12:58] Avión [IBE-001] COMPLETÓ ciclo en 3 ms
+[2025-10-28 14:12:59] Avión [IBE-002] INICIA ciclo
+[2025-10-28 14:12:59] Avión [IBE-002] solicita aterrizaje
+[2025-10-28 14:12:59] Avión [IBE-002] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:12:59] Avión [IBE-002] aterrizó en Pista [R1]
+[2025-10-28 14:12:59] Avión [IBE-002] se desplaza a Puerta [PUE1]
+[2025-10-28 14:12:59] Pasajeros se montan en Avión [IBE-002]
+[2025-10-28 14:12:59] Avión [IBE-002] finalizó en Puerta [PUE1]
+[2025-10-28 14:12:59] Avión [IBE-002] solicita despegue
+[2025-10-28 14:12:59] Avión [IBE-002] autorizado para despegar en Pista [R1]
+[2025-10-28 14:12:59] Avión [IBE-002] despegó de Pista [R1]
+[2025-10-28 14:12:59] Avión [IBE-002] ahora está en vuelo
+[2025-10-28 14:12:59] Avión [IBE-002] COMPLETÓ ciclo en 11 ms
+[2025-10-28 14:12:59] Avión [IBE-003] INICIA ciclo
+[2025-10-28 14:12:59] Avión [IBE-003] solicita aterrizaje
+[2025-10-28 14:12:59] Avión [IBE-003] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:12:59] Avión [IBE-003] aterrizó en Pista [R1]
+[2025-10-28 14:12:59] Avión [IBE-003] se desplaza a Puerta [PUE1]
+[2025-10-28 14:12:59] Pasajeros se montan en Avión [IBE-003]
+[2025-10-28 14:12:59] Avión [IBE-003] finalizó en Puerta [PUE1]
+[2025-10-28 14:12:59] Avión [IBE-003] solicita despegue
+[2025-10-28 14:12:59] Avión [IBE-003] autorizado para despegar en Pista [R1]
+[2025-10-28 14:12:59] Avión [IBE-003] despegó de Pista [R1]
+[2025-10-28 14:12:59] Avión [IBE-003] ahora está en vuelo
+[2025-10-28 14:12:59] Avión [IBE-003] COMPLETÓ ciclo en 2 ms
+[2025-10-28 14:13:00] Avión [IBE-004] INICIA ciclo
+[2025-10-28 14:13:00] Avión [IBE-004] solicita aterrizaje
+[2025-10-28 14:13:00] Avión [IBE-004] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:00] Avión [IBE-004] aterrizó en Pista [R1]
+[2025-10-28 14:13:00] Avión [IBE-004] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:00] Pasajeros se montan en Avión [IBE-004]
+[2025-10-28 14:13:00] Avión [IBE-004] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:00] Avión [IBE-004] solicita despegue
+[2025-10-28 14:13:00] Avión [IBE-004] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:00] Avión [IBE-004] despegó de Pista [R1]
+[2025-10-28 14:13:00] Avión [IBE-004] ahora está en vuelo
+[2025-10-28 14:13:00] Avión [IBE-004] COMPLETÓ ciclo en 2 ms
+[2025-10-28 14:13:00] Avión [IBE-005] INICIA ciclo
+[2025-10-28 14:13:00] Avión [IBE-005] solicita aterrizaje
+[2025-10-28 14:13:00] Avión [IBE-005] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:00] Avión [IBE-005] aterrizó en Pista [R1]
+[2025-10-28 14:13:00] Avión [IBE-005] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:00] Pasajeros se montan en Avión [IBE-005]
+[2025-10-28 14:13:00] Avión [IBE-005] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:00] Avión [IBE-005] solicita despegue
+[2025-10-28 14:13:00] Avión [IBE-005] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:00] Avión [IBE-005] despegó de Pista [R1]
+[2025-10-28 14:13:00] Avión [IBE-005] ahora está en vuelo
+[2025-10-28 14:13:00] Avión [IBE-005] COMPLETÓ ciclo en 4 ms
+[2025-10-28 14:13:01] Avión [IBE-006] INICIA ciclo
+[2025-10-28 14:13:01] Avión [IBE-006] solicita aterrizaje
+[2025-10-28 14:13:01] Avión [IBE-006] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:01] Avión [IBE-006] aterrizó en Pista [R1]
+[2025-10-28 14:13:01] Avión [IBE-006] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:01] Pasajeros se montan en Avión [IBE-006]
+[2025-10-28 14:13:01] Avión [IBE-006] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:01] Avión [IBE-006] solicita despegue
+[2025-10-28 14:13:01] Avión [IBE-006] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:01] Avión [IBE-006] despegó de Pista [R1]
+[2025-10-28 14:13:01] Avión [IBE-006] ahora está en vuelo
+[2025-10-28 14:13:01] Avión [IBE-006] COMPLETÓ ciclo en 3 ms
+[2025-10-28 14:13:01] Avión [IBE-007] INICIA ciclo
+[2025-10-28 14:13:01] Avión [IBE-007] solicita aterrizaje
+[2025-10-28 14:13:01] Avión [IBE-007] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:01] Avión [IBE-007] aterrizó en Pista [R1]
+[2025-10-28 14:13:01] Avión [IBE-007] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:01] Pasajeros se montan en Avión [IBE-007]
+[2025-10-28 14:13:01] Avión [IBE-007] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:01] Avión [IBE-007] solicita despegue
+[2025-10-28 14:13:01] Avión [IBE-007] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:01] Avión [IBE-007] despegó de Pista [R1]
+[2025-10-28 14:13:01] Avión [IBE-007] ahora está en vuelo
+[2025-10-28 14:13:01] Avión [IBE-007] COMPLETÓ ciclo en 2 ms
+[2025-10-28 14:13:02] Avión [IBE-008] INICIA ciclo
+[2025-10-28 14:13:02] Avión [IBE-008] solicita aterrizaje
+[2025-10-28 14:13:02] Avión [IBE-008] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:02] Avión [IBE-008] aterrizó en Pista [R1]
+[2025-10-28 14:13:02] Avión [IBE-008] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:02] Pasajeros se montan en Avión [IBE-008]
+[2025-10-28 14:13:02] Avión [IBE-008] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:02] Avión [IBE-008] solicita despegue
+[2025-10-28 14:13:02] Avión [IBE-008] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:02] Avión [IBE-008] despegó de Pista [R1]
+[2025-10-28 14:13:02] Avión [IBE-008] ahora está en vuelo
+[2025-10-28 14:13:02] Avión [IBE-008] COMPLETÓ ciclo en 7 ms
+[2025-10-28 14:13:02] Avión [IBE-009] INICIA ciclo
+[2025-10-28 14:13:02] Avión [IBE-009] solicita aterrizaje
+[2025-10-28 14:13:02] Avión [IBE-009] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:02] Avión [IBE-009] aterrizó en Pista [R1]
+[2025-10-28 14:13:02] Avión [IBE-009] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:02] Pasajeros se montan en Avión [IBE-009]
+[2025-10-28 14:13:02] Avión [IBE-009] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:02] Avión [IBE-009] solicita despegue
+[2025-10-28 14:13:02] Avión [IBE-009] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:02] Avión [IBE-009] despegó de Pista [R1]
+[2025-10-28 14:13:02] Avión [IBE-009] ahora está en vuelo
+[2025-10-28 14:13:02] Avión [IBE-009] COMPLETÓ ciclo en 6 ms
+[2025-10-28 14:13:03] Avión [IBE-010] INICIA ciclo
+[2025-10-28 14:13:03] Avión [IBE-010] solicita aterrizaje
+[2025-10-28 14:13:03] Avión [IBE-010] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:03] Avión [IBE-010] aterrizó en Pista [R1]
+[2025-10-28 14:13:03] Avión [IBE-010] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:03] Pasajeros se montan en Avión [IBE-010]
+[2025-10-28 14:13:03] Avión [IBE-010] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:03] Avión [IBE-010] solicita despegue
+[2025-10-28 14:13:03] Avión [IBE-010] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:03] Avión [IBE-010] despegó de Pista [R1]
+[2025-10-28 14:13:03] Avión [IBE-010] ahora está en vuelo
+[2025-10-28 14:13:03] Avión [IBE-010] COMPLETÓ ciclo en 7 ms
+[2025-10-28 14:13:03] Avión [IBE-011] INICIA ciclo
+[2025-10-28 14:13:03] Avión [IBE-011] solicita aterrizaje
+[2025-10-28 14:13:03] Avión [IBE-011] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:03] Avión [IBE-011] aterrizó en Pista [R1]
+[2025-10-28 14:13:03] Avión [IBE-011] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:03] Pasajeros se montan en Avión [IBE-011]
+[2025-10-28 14:13:03] Avión [IBE-011] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:03] Avión [IBE-011] solicita despegue
+[2025-10-28 14:13:03] Avión [IBE-011] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:03] Avión [IBE-011] despegó de Pista [R1]
+[2025-10-28 14:13:03] Avión [IBE-011] ahora está en vuelo
+[2025-10-28 14:13:03] Avión [IBE-011] COMPLETÓ ciclo en 4 ms
+[2025-10-28 14:13:04] Avión [IBE-012] INICIA ciclo
+[2025-10-28 14:13:04] Avión [IBE-012] solicita aterrizaje
+[2025-10-28 14:13:04] Avión [IBE-012] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:04] Avión [IBE-012] aterrizó en Pista [R1]
+[2025-10-28 14:13:04] Avión [IBE-012] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:04] Pasajeros se montan en Avión [IBE-012]
+[2025-10-28 14:13:04] Avión [IBE-012] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:04] Avión [IBE-012] solicita despegue
+[2025-10-28 14:13:04] Avión [IBE-012] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:04] Avión [IBE-012] despegó de Pista [R1]
+[2025-10-28 14:13:04] Avión [IBE-012] ahora está en vuelo
+[2025-10-28 14:13:04] Avión [IBE-012] COMPLETÓ ciclo en 3 ms
+[2025-10-28 14:13:04] Avión [IBE-013] INICIA ciclo
+[2025-10-28 14:13:04] Avión [IBE-013] solicita aterrizaje
+[2025-10-28 14:13:04] Avión [IBE-013] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:04] Avión [IBE-013] aterrizó en Pista [R1]
+[2025-10-28 14:13:04] Avión [IBE-013] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:04] Pasajeros se montan en Avión [IBE-013]
+[2025-10-28 14:13:04] Avión [IBE-013] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:04] Avión [IBE-013] solicita despegue
+[2025-10-28 14:13:04] Avión [IBE-013] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:04] Avión [IBE-013] despegó de Pista [R1]
+[2025-10-28 14:13:04] Avión [IBE-013] ahora está en vuelo
+[2025-10-28 14:13:04] Avión [IBE-013] COMPLETÓ ciclo en 1 ms
+[2025-10-28 14:13:05] Avión [IBE-014] INICIA ciclo
+[2025-10-28 14:13:05] Avión [IBE-014] solicita aterrizaje
+[2025-10-28 14:13:05] Avión [IBE-014] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:05] Avión [IBE-014] aterrizó en Pista [R1]
+[2025-10-28 14:13:05] Avión [IBE-014] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:05] Pasajeros se montan en Avión [IBE-014]
+[2025-10-28 14:13:05] Avión [IBE-014] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:05] Avión [IBE-014] solicita despegue
+[2025-10-28 14:13:05] Avión [IBE-014] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:05] Avión [IBE-014] despegó de Pista [R1]
+[2025-10-28 14:13:05] Avión [IBE-014] ahora está en vuelo
+[2025-10-28 14:13:05] Avión [IBE-014] COMPLETÓ ciclo en 7 ms
+[2025-10-28 14:13:05] Avión [IBE-015] INICIA ciclo
+[2025-10-28 14:13:05] Avión [IBE-015] solicita aterrizaje
+[2025-10-28 14:13:05] Avión [IBE-015] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:05] Avión [IBE-015] aterrizó en Pista [R1]
+[2025-10-28 14:13:05] Avión [IBE-015] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:05] Pasajeros se montan en Avión [IBE-015]
+[2025-10-28 14:13:05] Avión [IBE-015] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:05] Avión [IBE-015] solicita despegue
+[2025-10-28 14:13:05] Avión [IBE-015] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:05] Avión [IBE-015] despegó de Pista [R1]
+[2025-10-28 14:13:05] Avión [IBE-015] ahora está en vuelo
+[2025-10-28 14:13:05] Avión [IBE-015] COMPLETÓ ciclo en 8 ms
+[2025-10-28 14:13:06] Avión [IBE-016] INICIA ciclo
+[2025-10-28 14:13:06] Avión [IBE-016] solicita aterrizaje
+[2025-10-28 14:13:06] Avión [IBE-016] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:06] Avión [IBE-016] aterrizó en Pista [R1]
+[2025-10-28 14:13:06] Avión [IBE-016] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:06] Pasajeros se montan en Avión [IBE-016]
+[2025-10-28 14:13:06] Avión [IBE-016] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:06] Avión [IBE-016] solicita despegue
+[2025-10-28 14:13:06] Avión [IBE-016] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:06] Avión [IBE-016] despegó de Pista [R1]
+[2025-10-28 14:13:06] Avión [IBE-016] ahora está en vuelo
+[2025-10-28 14:13:06] Avión [IBE-016] COMPLETÓ ciclo en 7 ms
+[2025-10-28 14:13:06] Avión [IBE-017] INICIA ciclo
+[2025-10-28 14:13:06] Avión [IBE-017] solicita aterrizaje
+[2025-10-28 14:13:06] Avión [IBE-017] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:06] Avión [IBE-017] aterrizó en Pista [R1]
+[2025-10-28 14:13:06] Avión [IBE-017] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:06] Pasajeros se montan en Avión [IBE-017]
+[2025-10-28 14:13:06] Avión [IBE-017] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:06] Avión [IBE-017] solicita despegue
+[2025-10-28 14:13:06] Avión [IBE-017] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:06] Avión [IBE-017] despegó de Pista [R1]
+[2025-10-28 14:13:06] Avión [IBE-017] ahora está en vuelo
+[2025-10-28 14:13:06] Avión [IBE-017] COMPLETÓ ciclo en 5 ms
+[2025-10-28 14:13:07] Avión [IBE-018] INICIA ciclo
+[2025-10-28 14:13:07] Avión [IBE-018] solicita aterrizaje
+[2025-10-28 14:13:07] Avión [IBE-018] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:07] Avión [IBE-018] aterrizó en Pista [R1]
+[2025-10-28 14:13:07] Avión [IBE-018] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:07] Pasajeros se montan en Avión [IBE-018]
+[2025-10-28 14:13:07] Avión [IBE-018] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:07] Avión [IBE-018] solicita despegue
+[2025-10-28 14:13:07] Avión [IBE-018] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:07] Avión [IBE-018] despegó de Pista [R1]
+[2025-10-28 14:13:07] Avión [IBE-018] ahora está en vuelo
+[2025-10-28 14:13:07] Avión [IBE-018] COMPLETÓ ciclo en 2 ms
+[2025-10-28 14:13:07] Avión [IBE-019] INICIA ciclo
+[2025-10-28 14:13:07] Avión [IBE-019] solicita aterrizaje
+[2025-10-28 14:13:07] Avión [IBE-019] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:07] Avión [IBE-019] aterrizó en Pista [R1]
+[2025-10-28 14:13:07] Avión [IBE-019] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:07] Pasajeros se montan en Avión [IBE-019]
+[2025-10-28 14:13:07] Avión [IBE-019] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:07] Avión [IBE-019] solicita despegue
+[2025-10-28 14:13:07] Avión [IBE-019] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:07] Avión [IBE-019] despegó de Pista [R1]
+[2025-10-28 14:13:07] Avión [IBE-019] ahora está en vuelo
+[2025-10-28 14:13:07] Avión [IBE-019] COMPLETÓ ciclo en 3 ms
+[2025-10-28 14:13:08] Avión [IBE-020] INICIA ciclo
+[2025-10-28 14:13:08] Avión [IBE-020] solicita aterrizaje
+[2025-10-28 14:13:08] Avión [IBE-020] autorizado para aterrizar en Pista [R1]
+[2025-10-28 14:13:08] Avión [IBE-020] aterrizó en Pista [R1]
+[2025-10-28 14:13:08] Avión [IBE-020] se desplaza a Puerta [PUE1]
+[2025-10-28 14:13:08] Pasajeros se montan en Avión [IBE-020]
+[2025-10-28 14:13:08] Avión [IBE-020] finalizó en Puerta [PUE1]
+[2025-10-28 14:13:08] Avión [IBE-020] solicita despegue
+[2025-10-28 14:13:08] Avión [IBE-020] autorizado para despegar en Pista [R1]
+[2025-10-28 14:13:08] Avión [IBE-020] despegó de Pista [R1]
+[2025-10-28 14:13:08] Avión [IBE-020] ahora está en vuelo
+[2025-10-28 14:13:08] Avión [IBE-020] COMPLETÓ ciclo en 1 ms
+[2025-10-28 14:13:08] Simulación Finalizada. Cerrando registro.
